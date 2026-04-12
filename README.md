@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello! 👋
 
 Welcome to my GitHub profile! I’m an undergraduate senior in **Electrical & Computer Engineering** (minor in Mechanical Engineering) at Cornell University.  
 
