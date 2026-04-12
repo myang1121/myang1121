@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Welcome to my GitHub profile! I’m an undergraduate junior in **Electrical & Computer Engineering** (minor in Mechanical Engineering) at Cornell University.  
+Welcome to my GitHub profile! I’m an undergraduate senior in **Electrical & Computer Engineering** (minor in Mechanical Engineering) at Cornell University.  
 
 ## About Me ⭐️
 I have hands‑on experience in:
